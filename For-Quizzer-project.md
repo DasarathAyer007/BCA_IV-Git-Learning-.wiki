@@ -1,2 +1,4 @@
 This is for Quizzer project
-new 
+Tasks : 
+1. Add NavBar
+2. Add Bg Color in 
